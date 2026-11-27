@@ -429,9 +429,9 @@ def main():  # função principal que exibe o menu e controla o fluxo do program
     eleitores_que_votaram = carregar_eleitores_que_votaram()  # carrega os títulos que já votaram anteriormente
 
     while True:  # laço infinito que mantém o menu ativo até escolher sair
-        print("\n" + "=" * 40)  # imprime borda superior do menu
+        print("\n" + "=" * 60)  # imprime borda superior do menu
         print("       URNA ELETRÔNICA - MENU")  # imprime título do menu
-        print("=" * 40)  # imprime linha divisória
+        print("=" * 60)  # imprime linha divisória
         status_c = f"{len(candidatos)} carregado(s)" if candidatos else "não carregados"  # texto de status dos candidatos
         status_e = f"{len(eleitores)} carregado(s)" if eleitores else "não carregados"    # texto de status dos eleitores
         print(f"Candidatos: {status_c} | Eleitores: {status_e}")  # mostra na tela se os arquivos já foram lidos
@@ -441,7 +441,7 @@ def main():  # função principal que exibe o menu e controla o fluxo do program
         print("4 - Apurar votos")               # opção 4
         print("5 - Mostrar resultados")         # opção 5
         print("6 - Fechar programa")            # opção 6
-        print("=" * 40)  # imprime borda inferior do menu
+        print("=" * 60)  # imprime borda inferior do menu
 
         opcao = input("Escolha uma opção: ").strip()  # lê a opção escolhida pelo mesário
         dados_carregados = bool(candidatos) and bool(eleitores)  # verifica se candidatos e eleitores já estão carregados

@@ -1,10 +1,27 @@
-José da Silva, 7321, PTB, MG, F
-Mariana Oliveira, 4510, PSD, MG, F
-Carlos Nascimento, 18151, MDB, MG, E
-Fernanda Costa, 22333, PL, MG, E
-Pedro de Azevedo, 731, PTB, MG, S
-Helena Martins, 151, MDB, MG, S
+José da Silva, 7321, PXA, MG, F
+Mariana Oliveira, 4510, PCT, MG, F
+Maria do Carmo, 7321, PZR, SP, F
+Roberto Fagundes, 8820, PMK, SP, F
+Fernanda Alencar, 3140, PBL, RJ, F
+Tiago Vasconcelos, 6290, PFN, RJ, F
+Carlos Nascimento, 18151, PXA, MG, E
+Patrícia Resende, 22333, PQR, MG, E
+Eduardo Sampaio, 18151, PCT, SP, E
+Camila Nogueira, 54120, PZR, SP, E
+Bruno Azevedo, 41230, PMK, RJ, E
+Letícia Moraes, 77890, PBL, RJ, E
+Pedro de Azevedo, 731, PXA, MG, S
+Helena Martins, 151, PFN, MG, S
+Antônio Prado, 731, PZR, SP, S
+Silvia Bueno, 420, PMK, SP, S
+Marcelo Peixoto, 310, PCT, RJ, S
+Renata Goulart, 890, PQR, RJ, S
 Emília Santos, 15, PCT, MG, G
-Ricardo Teixeira, 30, NOVO, MG, G
-Paulo da Cunha, 18, PXB, SP, P
-Beatriz Almeida, 44, PDT, MG, P
+Ricardo Teixeira, 30, PQR, MG, G
+Henrique Bittencourt, 15, PXA, SP, G
+Vanessa Ferraz, 42, PBL, SP, G
+Gustavo Lacerda, 27, PFN, RJ, G
+Daniela Monteiro, 61, PMK, RJ, G
+Paulo da Cunha, 18, PZR, SP, P
+Beatriz Almeida, 44, PXA, MG, P
+Leonardo Teles, 55, PCT, RJ, P
