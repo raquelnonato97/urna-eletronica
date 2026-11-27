@@ -1,0 +1,10 @@
+José da Silva, 7321, PTB, MG, F
+Mariana Oliveira, 4510, PSD, MG, F
+Carlos Nascimento, 18151, MDB, MG, E
+Fernanda Costa, 22333, PL, MG, E
+Pedro de Azevedo, 731, PTB, MG, S
+Helena Martins, 151, MDB, MG, S
+Emília Santos, 15, PCT, MG, G
+Ricardo Teixeira, 30, NOVO, MG, G
+Paulo da Cunha, 18, PXB, SP, P
+Beatriz Almeida, 44, PDT, MG, P

@@ -1,0 +1,10 @@
+Pedro de Assis, MG17845369, 015443020272, Formiga, MG
+Carla Machado, SP156987456, 848242120221, Osasco, SP
+Luís Silva, RS16457956, 73278703030, Santa Maria, RS
+Ana Clara Souza, MG18452910, 123456780141, Lavras, MG
+Lucas Ferreira, MG19283746, 234567890213, Belo Horizonte, MG
+Juliana Ribeiro, MG16543219, 345678900385, Varginha, MG
+Rafael Mendes, MG20192837, 456789010457, Juiz de Fora, MG
+Camila Barbosa, MG15987654, 567890120529, Uberlândia, MG
+Gabriel Rocha, MG21436587, 678901230690, Pouso Alegre, MG
+Larissa Nogueira, MG14725836, 789012340762, Divinópolis, MG
